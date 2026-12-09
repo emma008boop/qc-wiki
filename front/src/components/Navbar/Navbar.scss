@@ -1,54 +1,55 @@
 @use "../../styles/variables" as *;
 
 .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
   width: 100%;
+  height: $navbar-height;
   background-color: $color-background;
   border-bottom: 1px solid $color-gray-200;
 
   &__container {
+    box-sizing: border-box;
     width: 100%;
+    height: 100%;
     max-width: $container-max-width;
-    min-height: 64px;
-    margin: 0 auto;
+    margin: 0;
     padding: 0 $spacing-md;
 
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: start;
+    gap: $spacing-md;
+  }
+
+  &__department__container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    height: 70%;
+    aspect-ratio: 1 / 1;
+    padding: 0;
+
+    background-color: $color-green;
+    border-radius: $radius-md;
   }
 
   &__brand {
-    color: $color-text;
+    color: $color-gray-100;
     font-size: $font-size-lg;
     font-weight: $font-weight-bold;
+    line-height: 1;
     text-decoration: none;
+    padding: 0;
   }
 
-  &__navigation {
-    display: flex;
-    align-items: center;
-    gap: $spacing-md;
-    
-    .button {
-      font-size: $font-size-xs;
-      font-family: $font-family-heading;
-      color: $color-black;
-      font-weight: $font-weight-medium;
-      border-radius: $radius-md;
-      padding: 8px 15px;
-      border: none;
-      cursor: pointer;
-    }
-    .button--secondary {
-      background-color: $color-pink;
-      color: $color-white;
-
-    }
-    .button--secondary:hover {
-      transform: scale(1.050);
-      transition: transform 100ms ease-in;
-    }
-    
+  &__company {
+    color: $color-text;
+    font-weight: $font-weight-bold;
   }
 
 

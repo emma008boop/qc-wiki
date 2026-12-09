@@ -1,7 +1,9 @@
+@use "../styles/variables" as *;
+
 .layout__body {
     display: grid;
     grid-template-columns: 240px minmax(0, 1fr) 160px;
-    min-height: calc(100vh - 64px);
+    min-height: calc(100vh - $navbar-height);
 }
 // @media (max-width: 1024px) {
 //     .layout__body {

@@ -19,7 +19,7 @@ function ContentList({ items }) {
   );
 }
 
-ContentList.propTypes = {
+ContentList.propTypes = { 
   items: PropTypes.arrayOf(PropTypes.string),
 };
 

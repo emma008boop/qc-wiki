@@ -5,20 +5,15 @@ function Navbar() {
   return (
     <header className="navbar">
       <div className="navbar__container">
-        <a href="/" className="navbar__brand">
-          QC Wiki
-        </a>
-
-        <nav className="navbar__navigation" aria-label="Navegación principal">
-          <Button
-            variant="secondary"
-          >
-            Crear cuenta
-          </Button>      
-          <Button>
-            Iniciar sesión
-          </Button>
-        </nav>
+        
+        <div className="navbar__department__container"> 
+          <a href="/" className="navbar__brand">
+            QC 
+          </a>
+        </div>
+        <div className="navbar__company">
+          Noble union
+        </div>
       </div>
     </header>
   );
