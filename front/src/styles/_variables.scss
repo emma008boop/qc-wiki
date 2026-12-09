@@ -6,9 +6,10 @@
 // ---------- Brand Colors ----------
 
 $color-yellow: #ffd200;
-$color-blue: #1e5eff;
+$color-blue: #6086e7;
 $color-purple: #7c3aed;
 $color-pink: #ff005c;
+$color-green: #176B5A;
 
 // ---------- Neutral Colors ----------
 
@@ -39,7 +40,7 @@ $color-border: $color-gray-200;
 
 // ---------- Typography ----------
 
-$font-family-base: "Poppins", sans-serif;
+$font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;;
 $font-family-heading: $font-family-base;
 $font-family-mono: "Fira Code", monospace;
 
@@ -88,7 +89,7 @@ $shadow-lg: 0 10px 30px rgba($color-black, 0.16);
 // ---------- Layout ----------
 
 $container-max-width: 1200px;
-$navbar-height: 64px;
+$navbar-height: clamp(3.5rem, 7vh, 4.5rem);
 $sidebar-width: 160px;
 
 // ---------- Breakpoints ----------
