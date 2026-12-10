@@ -12,7 +12,7 @@ function Navbar() {
           </a>
         </div>
         <div className="navbar__company">
-          Noble union
+          Noble
         </div>
       </div>
     </header>

@@ -1,8 +1,10 @@
 @use "../../styles/variables" as *;
 
+$step-accent: #1f9d55;
+$step-accent-bg: #e8f6ee;
+
 .home-page {
   width: 100%;
-  max-width: 880px;
   padding: $spacing-lg;
 
   &__title {
@@ -14,7 +16,112 @@
     margin: 0;
   }
 
-  @media (max-width: $breakpoint-md - 1px) {
+  &__section {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-md;
+
+    h2 {
+      margin: 0;
+    }
+  }
+
+  &__section-description {
+    max-width: 640px;
+    margin: 0;
+
+    font-size: $font-size-sm;
+    line-height: 1.5;
+  }
+
+  &__divider {
+    margin: $spacing-lg 0 0;
+
+    border: 0;
+    border-top: 1px solid $color-border;
+  }
+
+  &__steps {
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    background-color: $color-background;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+
+    list-style: none;
+  }
+
+  &__step {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+
     padding: $spacing-md;
+
+    & + & {
+      border-top: 1px solid $color-border;
+    }
+  }
+
+  &__step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 2rem;
+    height: 2rem;
+
+    border-radius: $radius-full;
+
+    background-color: $step-accent-bg;
+    color: $step-accent;
+
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    line-height: 1;
+  }
+
+  &__step-content {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xs;
+
+    min-width: 0;
+  }
+
+  &__step-title {
+    margin: 0;
+
+    color: $color-text;
+
+    font-size: $font-size-md;
+    font-weight: $font-weight-semibold;
+    line-height: 1.4;
+  }
+
+  &__step-description {
+    margin: 0;
+
+    color: $color-text-muted;
+
+    font-size: $font-size-sm;
+    line-height: 1.4;
+  }
+
+  &__step-chevron {
+    flex-shrink: 0;
+
+    width: 8px;
+    height: 8px;
+    margin-left: auto;
+
+    border-right: 1.5px solid $color-gray-300;
+    border-bottom: 1.5px solid $color-gray-300;
+
+    transform: rotate(-45deg);
   }
 }
