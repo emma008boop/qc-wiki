@@ -1,23 +1,19 @@
+import { NavLink } from "react-router-dom";
 import "./LeftSidebar.scss";
 import SidebarGroup from "./SidebarGroup/SidebarGroup";
 
 function LeftSidebar() {
   const menuData = [
     {
-      title: "Rater QC",
+      title: "Omega MGA",
       defaultOpen: false,
       links: [
         {
-          label: "Documentación",
-          href: "/documentation",
-          isActive: true,
-        },
-        {
-          label: "Cómo usarlo",
+          label: "General",
           href: "/documentation/getting-started",
         },
         {
-          label: "Descargar",
+          label: "Proceso ",
           href: "/documentation/download",
         },
       ],
@@ -48,6 +44,22 @@ function LeftSidebar() {
         className="left-sidebar__navigation"
         aria-label="Navegación de documentación"
       >
+        <NavLink
+          to="/"
+          end
+          className={({ isActive }) =>
+            `left-sidebar__home ${
+              isActive ? "left-sidebar__home--active" : ""
+            }`
+          }
+        >
+          QC Wiki
+        </NavLink>
+
+        <span className="left-sidebar__mga">
+          MGA's
+        </span>
+
         {menuData.map((group) => (
           <SidebarGroup
             key={group.title}
