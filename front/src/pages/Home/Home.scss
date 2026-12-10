@@ -1,0 +1,20 @@
+@use "../../styles/variables" as *;
+
+.home-page {
+  width: 100%;
+  max-width: 880px;
+  padding: $spacing-lg;
+
+  &__title {
+    margin: 0 0 $spacing-sm;
+  }
+
+  &__description {
+    max-width: 560px;
+    margin: 0;
+  }
+
+  @media (max-width: $breakpoint-md - 1px) {
+    padding: $spacing-md;
+  }
+}
